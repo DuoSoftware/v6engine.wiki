@@ -200,9 +200,14 @@ Name | Value
 --- | --- 
 Securitytoken | `string` 
 
-**Path:**""
+| Name          | Value         | 
+| ------------- |:-------------:| 
+| Securitytoken | `string'      | 
+
+**Path:**"/ChangePassword/{NewPassword:string}"
 
 **output:**	
 ```  
+"bool"
 ```
-	changePassword     gorest.EndPoint `method:"GET" path:"/ChangePassword/{NewPassword:string}" output:"bool"`
+	
