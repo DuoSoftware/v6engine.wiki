@@ -20,7 +20,7 @@ POG is a service that helps the users apply record security. These record access
 | ------------- |:-------------:| 
 | Securitytoken | `string`      | 
 
-**Path:**""
+**Path:**"/POG/Add/"
 
 **output:**	
 ```  
