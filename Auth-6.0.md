@@ -123,9 +123,9 @@ Active: false
 ```
 
 **http Headers:**
-```
-Header["Securitytoken"]
-```
+| Name          | Value         | 
+| ------------- |:-------------:| 
+| Securitytoken | `string'      | 
 
 **Path:**"/RegisterTenantUser/"
 
@@ -196,9 +196,6 @@ Active: false
 **Method:** GET
 
 **Http Headers:**
-Name | Value 
---- | --- 
-Securitytoken | `string` 
 
 | Name          | Value         | 
 | ------------- |:-------------:| 
