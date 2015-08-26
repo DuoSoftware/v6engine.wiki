@@ -4,6 +4,7 @@ Mambati Auth 6.0  is a secure Token generator to access services provided by Mam
 **Method:**GET 
 **Path:**"/Login/{username:string}/{password:string}/{domain:string} 
 **output:**	
+```
 	{
 		UserID: "81be58d531e905b16aac87589984642a",
 		Username: "lasitha.senanayake@gmail.com",
@@ -16,6 +17,7 @@ Mambati Auth 6.0  is a secure Token generator to access services provided by Mam
 		Otherdata: {
 		TenentsAccessible: "[{"TenantID":"dilshan.duoweb.info","Name":""},{"TenantID":"eranga.duoweb.info","Name":""},{"TenantID":"election.duoweb.info","Name":"Election"},{"TenantID":"srilankanvotes.com","Name":"Sri Lankan Election 2015"},{"TenantID":"admin.srilankanvotes.com","Name":"Sri Lankan Election Results"},{"TenantID":"duosoftware2.duoweb.info","Name":"ABC"}]"}
 	}    
+```
 
 
 	autherize          gorest.EndPoint `method:"GET" path:"/Autherize/{SecurityToken:string}/{ApplicationID:string}" output:"AuthCertificate"`
