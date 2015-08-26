@@ -1,6 +1,11 @@
 Mambati Auth 6.0  is a secure Token generator to access services provided by Mambati platform. This is a reset API and help developers to integrate and develop secure application and secure api with a federated security implementation.
 
-login              gorest.EndPoint `method:"GET" path:"/Login/{username:string}/{password:string}/{domain:string}" output:"AuthCertificate"`
+# Login
+## Method:
+GET 
+## Path:"/Login/{username:string}/{password:string}/{domain:string} 
+## output:
+
 	autherize          gorest.EndPoint `method:"GET" path:"/Autherize/{SecurityToken:string}/{ApplicationID:string}" output:"AuthCertificate"`
 	getSession         gorest.EndPoint `method:"GET" path:"/GetSession/{SecurityToken:string}/{Domain:string}" output:"AuthCertificate"`
 	getAuthCode        gorest.EndPoint `method:"GET" path:"/GetAuthCode/{SecurityToken:string}/{ApplicationID:string}/{URI:string}" output:"string"`
