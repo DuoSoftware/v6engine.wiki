@@ -1,8 +1,8 @@
 Mambati Auth 6.0  is a secure Token generator to access services provided by Mambati platform. This is a reset API and help developers to integrate and develop secure application and secure api with a federated security implementation.
 
 ## Login
-**Method:**GET 
-**Path:**"/Login/{username:string}/{password:string}/{domain:string} 
+**Method:**GET --
+**Path:**"/Login/{username:string}/{password:string}/{domain:string}-- 
 **output:**	
 ```
 	{
