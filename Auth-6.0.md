@@ -123,6 +123,7 @@ Active: false
 ```
 
 **http Headers:**
+
 | Name          | Value         | 
 | ------------- |:-------------:| 
 | Securitytoken | `string'      | 
