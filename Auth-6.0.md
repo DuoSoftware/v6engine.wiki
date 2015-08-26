@@ -82,6 +82,7 @@ Mambati Auth 6.0  is a secure Token generator to access services provided by Mam
 **Method:** POST
 
 **Post Data:**
+
 ``
 {
 UserID: "",
@@ -106,7 +107,41 @@ ConfirmPassword: "password",
 Active: false
 }
 ```
-	addUser            gorest.EndPoint `method:"POST" path:"/UserRegistation/" postdata:"User"`
+## Register Users by sign in users 
+**Method:** POST
+
+**Post Data:**
+``
+{
+UserID: "",
+EmailAddress: "lasitha.senanayake@gmail.com",
+Name: "Lasitha Senanayake",
+Password: "password",
+ConfirmPassword: "password",
+Active: false
+}
+
+``
+
+**http Headers:**
+``
+Header["Securitytoken"]
+``
+
+**Path:**"/RegisterTenantUser/"
+
+**output:**	
+```  
+{
+UserID: "",
+EmailAddress: "lasitha.senanayake@gmail.com",
+Name: "Lasitha Senanayake",
+Password: "password",
+ConfirmPassword: "password",
+Active: false
+}
+```
+	
 	registerTenantUser gorest.EndPoint `method:"POST" path:"/RegisterTenantUser/" postdata:"User"`
 	userActivation     gorest.EndPoint `method:"GET" path:"/UserActivation/{token:string}" output:"bool"`
 	logOut             gorest.EndPoint `method:"GET" path:"/LogOut/{SecurityToken:string}" output:"bool"`
