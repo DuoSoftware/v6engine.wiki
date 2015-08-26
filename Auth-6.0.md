@@ -99,7 +99,7 @@ Active: false
 **output:**	
 ```  
 {
-UserID: "",
+UserID: "81be58d531e905b16aac87589984642a",
 EmailAddress: "lasitha.senanayake@gmail.com",
 Name: "Lasitha Senanayake",
 Password: "password",
@@ -111,27 +111,7 @@ Active: false
 **Method:** POST
 
 **Post Data:**
-``
-{
-UserID: "",
-EmailAddress: "lasitha.senanayake@gmail.com",
-Name: "Lasitha Senanayake",
-Password: "password",
-ConfirmPassword: "password",
-Active: false
-}
-
-``
-
-**http Headers:**
-``
-Header["Securitytoken"]
-``
-
-**Path:**"/RegisterTenantUser/"
-
-**output:**	
-```  
+```
 {
 UserID: "",
 EmailAddress: "lasitha.senanayake@gmail.com",
@@ -141,11 +121,88 @@ ConfirmPassword: "password",
 Active: false
 }
 ```
-	
-	registerTenantUser gorest.EndPoint `method:"POST" path:"/RegisterTenantUser/" postdata:"User"`
-	userActivation     gorest.EndPoint `method:"GET" path:"/UserActivation/{token:string}" output:"bool"`
-	logOut             gorest.EndPoint `method:"GET" path:"/LogOut/{SecurityToken:string}" output:"bool"`
-	getUser            gorest.EndPoint `method:"GET" path:"/GetUser/{Email:string}" output:"User"`
-	getGUID            gorest.EndPoint `method:"GET" path:"/GetGUID/" output:"string"`
-	forgotPassword     gorest.EndPoint `method:"GET" path:"/ForgotPassword/{EmailAddress:string}" output:"bool"`
+
+**http Headers:**
+```
+Header["Securitytoken"]
+```
+
+**Path:**"/RegisterTenantUser/"
+
+**output:**	
+```  
+{
+UserID: "81be58d531e905b16aac87589984642a",
+EmailAddress: "lasitha.senanayake@gmail.com",
+Name: "Lasitha Senanayake",
+Password: "password",
+ConfirmPassword: "password",
+Active: false
+}
+```
+## User Activation
+**Method:**GET
+
+**Path:**"/UserActivation/{token:string}"
+
+**output:**	
+```  
+"bool"
+```
+## Logout
+**Method:**GET
+
+**Path:**"/LogOut/{SecurityToken:string}"
+
+**output:**	
+```  
+"bool"
+```
+## Get User
+**Method:**GET
+
+**Path:**"/GetUser/{Email:string}"
+
+**output:**	
+```  
+{
+UserID: "81be58d531e905b16aac87589984642a",
+EmailAddress: "lasitha.senanayake@gmail.com",
+Name: "Lasitha Senanayake",
+Password: "password",
+ConfirmPassword: "password",
+Active: false
+}
+```
+## Get GUID
+**Method:** GET
+
+**Path:**"/GetGUID/"
+
+**output:**	
+```  
+"string"
+```
+## Forgot Password
+**Method:** GET
+
+**Path:**"/ForgotPassword/{EmailAddress:string}"
+
+**output:**	
+```  
+"bool"
+```
+## Change Password
+**Method:** GET
+
+**Http Headers:**
+Name | Value 
+--- | --- 
+Securitytoken | `string` 
+
+**Path:**""
+
+**output:**	
+```  
+```
 	changePassword     gorest.EndPoint `method:"GET" path:"/ChangePassword/{NewPassword:string}" output:"bool"`
