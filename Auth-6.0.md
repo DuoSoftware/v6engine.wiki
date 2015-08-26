@@ -3,12 +3,12 @@ Mambati Auth 6.0  is a secure Token generator to access services provided by Mam
 ## Login
 **Method:**GET 
 **Path:**"/Login/{username:string}/{password:string}/{domain:string} 
-**output:**
-    {
+**output:**	
+{
 UserID: "81be58d531e905b16aac87589984642a",
-Username: "dilshan@gmail.com",
-Name: "dilshan Liyanage",
-Email: "dilshan@gmail.com",
+Username: "lasitha.senanayake@gmail.com",
+Name: "Lasitha Senanayake",
+Email: "lasitha.senanayake@gmail.com",
 SecurityToken: "ecf8e3fce9133821b0c1e67e5b77ef31",
 Domain: "duoworld.duoweb.info",
 DataCaps: "#duoworld.duoweb.info#81be58d531e905b16aac87589984642a#1#2#4",
