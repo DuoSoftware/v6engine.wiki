@@ -187,7 +187,7 @@ Active: false
 ## Forgot Password
 **Method:** GET
 
-**Path:**"/ForgotPassword/{EmailAddress:string}"
+**Path:**"/ForgotPassword/{EmailAddress:string}/{RequestCode:string}"
 
 **output:**	
 ```  
@@ -202,7 +202,7 @@ Active: false
 | ------------- |:-------------:| 
 | Securitytoken | `string'      | 
 
-**Path:**"/ChangePassword/{NewPassword:string}"
+**Path:**"/ChangePassword/{OldPassword:string}/{NewPassword:string}"
 
 **output:**	
 ```  
