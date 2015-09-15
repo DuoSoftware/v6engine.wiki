@@ -160,3 +160,19 @@ Tenant 6.0 is a RESTapi to create tenants for the cloud platform its been used f
 ``` 
 "bool" 
 ```
+
+## Get Users
+**Method:** GET
+
+**Http Headers:**
+
+| Name          | Value         | 
+| ------------- |:-------------:| 
+| Securitytoken | `string`      | 
+
+**Path:**"/tenant/GetUsers/{TenantID:string}"
+
+**output:**	
+``` 
+"[]string" 
+```
